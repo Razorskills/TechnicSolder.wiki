@@ -1,4 +1,6 @@
-Welcome to the TechnicSolder wiki!
+Welcome to the Technic Solder wiki!
+
+## Basics:
 
 1. [How To Install](How-To-Install)
 
