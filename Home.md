@@ -1,9 +1,13 @@
 Welcome to the TechnicSolder wiki!
 
-[How To Install](How-To-Install)
+1. [How To Install](How-To-Install)
 
-[Adding Mods to the Mod Library](Adding-Mods-to-the-Mod-Library)
+2. [Adding Mods to the Mod Library](Adding-Mods-to-the-Mod-Library)
 
-[Creating a Modpack](Creating-a-Modpack)
+3. [Creating a Modpack](Creating-a-Modpack)
+
+5. [Linking with Technic Platform](Linking-with-Technic-Platform)
+
+## Advanced:
 
 [Using Amazon S3 with TechnicSolder](Using-Amazon-S3-with-TechnicSolder)
