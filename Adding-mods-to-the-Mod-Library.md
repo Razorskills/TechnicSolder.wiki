@@ -1,6 +1,6 @@
 1. Go to the FTP or folder that you are hosting the repo in
 2. Create a new folder called "mods" (no quotes) inside the repo folder
-3. Create a new folder with the mod name ex. Damage indicators will become "damage-indicators" as a folder
+3. Create a new folder with the mod name ex. Damage indicators will become "damage-indicators" as a folder. (This is the mod slug, it can be anything, and its always in lowercase.)
 4. Go to the Directory that you have your mod in that would like to use
 5. Mod packages are unzipped to the root modpack directory. As such, they have to be packaged accordingly.
 6. Upload the renamed file to the mod directory ex. the damage-indicators file we made in the last step will be uploaded to "whateveryourrepois/damage-indicators/"
