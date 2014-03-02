@@ -379,22 +379,16 @@ Now we create the modpack directory that we referenced in the solder.php config
 sudo mkdir modpack
 ```
 
-Then we go to the directory with the TechnicSolder
+Then we give permissions to the resources folder
 
 ```
-cd /var/www
+sudo chmod -R 777 resources
 ```
 
-Now we give permissions to TechnicSolder to modify its own folders.
+Then we give the modpack folder permissions.
 
 ```
-sudo chmod -R 775 TechnicSolder
-```
-
-Then we give the modpack folder max permissions.
-
-```
-sudo chmod 777 -R TechnicSolder/public/modpack
+sudo chmod 777 -R modpack
 ```
 
 ####Migrating the database
