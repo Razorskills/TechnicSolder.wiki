@@ -436,12 +436,3 @@ Click edit for the default admin account.
 Change the password and email to your own password and email.
 
 From here, you can also add any other account that you wish to add
-
-
-####Configing Solder API Keys
-
-Then go to the configure solder>API Key Management tab and click add API key.
-
-Type your TechnicPlatform account username for the name. You can get the API key by logging into TechnicPlatform and going to ModPack>My Modpacks menubar. On the left select "Configure Solder API" and your API key will be shown. Copy that to the API Key textbox on your TechnicSolder and press Add Key.
-
-Your Technic Solder is now ready for use!!
