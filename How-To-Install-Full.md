@@ -142,7 +142,7 @@ Now we will create a symbolic link to the TechnicSolder config in the sites-enab
 
 ```
 cd /etc/nginx/sites-enabled
-sudo ln -s ../sites-available/mysite
+sudo ln -s ../sites-available/technicSolder
 ```
 
 And turn Nginx back on
