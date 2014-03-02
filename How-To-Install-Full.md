@@ -181,8 +181,74 @@ Now we will go to /var/www with the change directory command where all of Nginx'
 cd /var/www
 ```
 
-With git installed, we can now clone TechnicSolder to our raspberry pi.
+With git installed, we can now clone TechnicSolder to our raspberry pi with the git clone command.
 
 ```
-git clone 
+git clone https://github.com/TechnicPack/TechnicSolder.git
 ```
+
+Now that we have TechnicSolder installed, we need to create the database in which TechicSolder will store its information. For a database, we need to install mysql.
+
+```
+sudo apt-get install mysql
+```
+
+During the installation it will ask for a root password. Type in a password.
+
+Now we launch the mysql shell on the root user.
+
+```
+mysql -u root -p
+```
+
+Type in the same password that you typed in during the installation of mysql
+
+Now we create the technicSolder database. Don't forget the semicolon.
+
+```
+create database solder;
+```
+
+Now we select the database.
+
+```
+use solder;
+```
+
+Now we create a user that will be used to access the solder database by TechnicSolder. Replace apassword with another password
+
+```
+create user 'technicUser'@'localhost' IDENTIFIED BY 'apassword';
+```
+
+Then we give that user access to the solder database.
+
+```
+grant all privileges on solder.* to 'technicUser'@'localhost';
+```
+
+Then we reload the permissions system.
+
+```
+flush privileges;
+```
+
+And exit the mysql shell.
+
+```
+quit
+```
+
+To test the new user type
+
+```
+mysql -u technicUser -p
+```
+
+Type in the password you made for technicUser. If you get no errors than the database is setup fine.
+
+Type quit to exit the mysql shell.
+```
+quit
+```
+
