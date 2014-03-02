@@ -163,6 +163,11 @@ After that the service should automatically be started and running. But we'll wa
 sudo service php5-fpm restart
 ```
 
+
+###Setting up TechnicSolder
+
+####Downloading dependencies
+
 Now we install the php extensions that TechnicSolder requires
 
 ```
@@ -181,11 +186,15 @@ Now we will go to /var/www with the change directory command where all of Nginx'
 cd /var/www
 ```
 
+####Downloading Technic Solder
+
 With git installed, we can now clone TechnicSolder to our raspberry pi with the git clone command.
 
 ```
 git clone https://github.com/TechnicPack/TechnicSolder.git
 ```
+
+####Setting up the MySql database
 
 Now that we have TechnicSolder installed, we need to create the database in which TechicSolder will store its information. For a database, we need to install mysql.
 
@@ -252,3 +261,187 @@ Type quit to exit the mysql shell.
 quit
 ```
 
+####Configing TechincSolder
+
+Now we navigate to the TechnicSolder application directory
+
+```
+cd /var/www/TechnicSolder/application
+```
+
+We can now copy the sample configs into the configs directory
+
+```
+sudo cp config-sample config
+cd config
+```
+
+Then, we open database.php with nano to set up the database connection options.
+
+```
+sudo nano database.php
+```
+
+Go down to the connections array. In it there will be a mysql array
+
+```php
+/*
+|--------------------------------------------------------------------------
+| Database Connections
+|--------------------------------------------------------------------------
+|
+| All of the database connections used by your application. Many of your
+| applications will no doubt only use one connection; however, you have
+| the freedom to specify as many connections as you can handle.
+|
+| All database work in Laravel is done through the PHP's PDO facilities,
+| so make sure you have the PDO drivers for your particular database of
+| choice installed on your machine.
+|
+*/
+
+'connections' => array(
+
+		'sqlite' => array(
+				'driver'   => 'sqlite',
+				'database' => 'application',
+				'prefix'   => '',
+		),
+
+		'mysql' => array(  # <<<<<==================== The Mysql array
+				'driver'   => 'mysql',
+				'host'     => '127.0.0.1',
+				'database' => 'database',
+				'username' => 'username',
+				'password' => '',
+				'charset'  => 'utf8',
+				'prefix'   => '',
+		),
+
+		'pgsql' => array(
+				'driver'   => 'pgsql',
+				'host'     => '127.0.0.1',
+				'database' => 'database',
+				'username' => 'root',
+				'password' => '',
+				'charset'  => 'utf8',
+				'prefix'   => '',
+				'schema'   => 'public',
+		),
+```
+
+
+We need to change the 
+1. Database name to "solder"
+2. Username to "technicUser"
+3. Password to the password you created for the technicUser
+
+Press control+x, 'y' to confirm save, and then finally enter to accept file name location.
+
+Now we open up the solder.php with nano
+
+```
+sudo nano solder.php
+```
+
+Change the repo_location to this. Do not leave out the slash at the end.
+
+```
+/var/www/TechnicSoler/public/modpack/
+```
+
+Then change the mirror url to http://999.999.999.999/modpack/ where 999.999.999.999 is your networks raspberry pi's external ip. This is not the same as an internal ip. To get your raspberry pi's external ip type "curl ifconfig.me". If you need to, you can temporarily exit your nano session by pressing control+z. Then you type the command.
+
+```
+curl ifconfig.me
+```
+
+Copy down the external ip somewhere and then type
+
+```
+fg
+```
+to resume your nano session.
+
+Then press control+x to exit, 'y' to save, and enter to confirm.
+
+Type 
+
+```
+cd ../../public
+```
+
+To go back 2 directories and into the public directory.
+
+Now we create the modpack directory that we referenced in the solder.php config
+
+```
+sudo mkdir modpack
+```
+
+Then we go to the directory with the TechnicSolder
+
+```
+cd /var/www
+```
+
+Now we give permissions to TechnicSolder to modify its own folders.
+
+```
+sudo chmod -R 775 TechnicSolder
+```
+
+Then we give the modpack folder max permissions.
+
+```
+sudo chmod 777 -R TechnicSolder/public/modpack
+```
+
+####Migrating the database
+
+Go to your TechnicSolder directory
+
+```
+cd /var/www/TechnicSolder
+```
+
+Type these two commands to migrate and instantiate your TechnicSolder database.
+
+```
+php artisan migrate:install
+php artisan migrate
+```
+
+If you get any errors, make sure your database.php configuration is correct.
+
+####Configing users
+
+Go to http://yourPisIp.com/ 
+You will be presented with a login page. Login with the email
+
+```
+admin@admin.com
+```
+
+and password
+
+```
+admin
+```
+
+Go to the configure solder>user management tab
+
+Click edit for the default admin account.
+
+Change the password and email to your own password and email.
+
+From here, you can also add any other account that you wish to add
+
+
+####Configing Solder API Keys
+
+Then go to the configure solder>API Key Management tab and click add API key.
+
+Type your TechnicPlatform account username for the name. You can get the API key by logging into TechnicPlatform and going to ModPack>My Modpacks menubar. On the left select "Configure Solder API" and your API key will be shown. Copy that to the API Key textbox on your TechnicSolder and press Add Key.
+
+Your Technic Solder is now ready for use!!
