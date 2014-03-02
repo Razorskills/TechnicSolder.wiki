@@ -4,7 +4,7 @@ Welcome to the Technic Solder wiki!
 
 [How To Install(Quick)](How-To-Install)
 
-[How To Install(Full)](How-To-Install-Full)
+[How To Install Solder on a Raspberry Pi](How-To-Install-Full)
 
 [Adding Mods to the Mod Library](Adding-Mods-to-the-Mod-Library)
 
