@@ -1,4 +1,4 @@
-This is a tutorial on how to install TechnicSolder onto a RaspberryPi(http://www.raspberrypi.org/) for anyone who has not had any previous experience setting up web servers.
+This is a tutorial on how to install TechnicSolder onto a [RaspberryPi](http://www.raspberrypi.org/) for anyone who has not had any previous experience setting up web servers.
 
 It is recommended that you have previous experience with any command line. (Microsoft Dos, Terminal)
 
