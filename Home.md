@@ -15,3 +15,5 @@ Welcome to the Technic Solder wiki!
 ## Advanced:
 
 [Using Amazon S3 with TechnicSolder](Using-Amazon-S3-with-TechnicSolder)
+
+[The Platform and iPv6](iPv6 info)
