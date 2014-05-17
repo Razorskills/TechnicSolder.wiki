@@ -391,6 +391,13 @@ Then we give the modpack folder permissions.
 sudo chmod 777 -R modpack
 ```
 
+Then we give the permission for Solder to store data.
+
+```
+cd ..
+sudo chmod 777 -R storage
+```
+
 ####Migrating the database
 
 Go to your TechnicSolder directory
