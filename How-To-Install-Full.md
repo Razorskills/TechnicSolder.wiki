@@ -429,4 +429,4 @@ Click edit for the default admin account.
 
 Change the password and email to your own password and email.
 
-From here, you can also add any other account that you wish to add
+From here, you can also add any other account that you wish to add.
