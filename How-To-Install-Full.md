@@ -196,7 +196,7 @@ cd /var/www
 With git installed, we can now clone TechnicSolder to our raspberry pi with the git clone command.
 
 ```
-git clone https://github.com/TechnicPack/TechnicSolder.git
+sudo git clone https://github.com/TechnicPack/TechnicSolder.git
 ```
 
 ####Setting up the MySql database
