@@ -277,7 +277,7 @@ cd /var/www/TechnicSolder/application
 We can now copy the sample configs into the configs directory
 
 ```
-sudo cp config-sample config
+sudo cp -r config-sample config
 cd config
 ```
 
