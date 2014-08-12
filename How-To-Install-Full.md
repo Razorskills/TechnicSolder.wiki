@@ -204,7 +204,7 @@ sudo git clone https://github.com/TechnicPack/TechnicSolder.git
 Now that we have TechnicSolder installed, we need to create the database in which TechicSolder will store its information. For a database, we need to install mysql.
 
 ```
-sudo apt-get install mysql
+sudo apt-get install mysql-server
 ```
 
 During the installation it will ask for a root password. Type in a password.
