@@ -103,7 +103,7 @@ sudo unlink /etc/nginx/sites-enabled/default
 
 Now we want to make our own configuration. So let's navigate to the configuration directory and make an empty file with the "touch" command
 ```
-sudo cd /etc/nginx/sites-available/
+cd /etc/nginx/sites-available/
 sudo touch technicSolder
 ```
 
