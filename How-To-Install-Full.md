@@ -56,10 +56,15 @@ Running a web server is one of the most common uses for the Raspberry Pi. In thi
 
 The first thing we're going to do is update our software sources and install Nginx.
 
-Type this command to update all of your install software to their newest versions
+Type this command to update the package lists. It will ask for a password. It won't show it as you type for security reasons.
 
 ```
 sudo apt-get update
+```
+And type this to update all of the Pi's installed software to the newest versions.
+
+```
+sudo apt-get upgrade
 ```
 
 After this is done, type this
