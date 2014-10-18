@@ -13,3 +13,7 @@
 ### Installation without shell access (e.g. Shared hosting)
 The instructions for this is identical to the instructions above, but instead of doing the installation directly on a remote server, you install it to a local server on your computer and run the commands.
 After that, you copy the MySQL database to your remote server.
+
+You can also run a cron job in the main solder directory (Not the public folder!) to execute the commands if possible.
+
+Some hosts will execute the commands if you just ask them to (Make sure they do it in the main solder folder, not your Public_html or something!)
