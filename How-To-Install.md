@@ -16,4 +16,4 @@ After that, you copy the MySQL database to your remote server.
 
 You can also run a cron job in the main solder directory (Not the public folder!) to execute the commands if possible.
 
-Some hosts will execute the commands if you just ask them to (Make sure they do it in the main solder folder, not your Public_html or something!)
+Some hosts will execute the commands if you just ask them to (Make sure to have them execute the commands in the main solder folder, not your Public_html or something!)
