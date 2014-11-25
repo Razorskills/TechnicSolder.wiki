@@ -4,9 +4,9 @@ Then you must zip the mods directory and name it according to the TechnicSolder 
 
 If you want to include customised configuration files for your mod pack, you should create a "config" directory at the same level as the "mods" directory mentioned above, and place your customised files within it. You then include both directories in your zip file. The structure might look like this:
 
-mods
+- mods
   - modfile.jar
-config
+- config
   - modconfig.cfg
   - modconfig_directory
     - otherconfig.cfg
