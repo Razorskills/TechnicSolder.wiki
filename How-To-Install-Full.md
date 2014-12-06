@@ -1,4 +1,12 @@
-This is a tutorial on how to install TechnicSolder onto a [RaspberryPi](http://www.raspberrypi.org/) for anyone who has not had any previous experience setting up web servers.
+**Notice:** This tutorial ***may*** work for the newer version of Solder on the l4port branch, but no guarantees can be made. It is recommended to not install the new Solder using this tutorial unless you know what you are doing.
+
+To select the new TechnicSolder branch, type the following command to clone the newer repository.
+
+```
+sudo git clone -b l4port https://github.com/TechnicPack/TechnicSolder.git
+```
+***
+This is a tutorial on how to install the old TechnicSolder onto a [RaspberryPi](http://www.raspberrypi.org/) for anyone who has not had any previous experience setting up web servers. 
 
 It is recommended that you have previous experience with any command line. (Microsoft Dos, Terminal)
 
@@ -48,20 +56,20 @@ Now that you have a way to interact with the raspberry pi, we need to install th
 
 ###Setting up the Nginx web server
 
-Nginx (pronounced "engine-ex") is a web server that hosts html, php, and a wide variety of other things. Nginx is exactly what we need because it uses almost no ram (Like 3 megabytes) and it is extremely lightweight. Your pi could handle tens of thousands of requests with no problems.
+Nginx (pronounced "engine-ex") is an extremely lightweight web server that hosts html, php, and a wide variety of other things. Nginx excels in serving static content, with only 1 megabyte of RAM used for 6,500 requests per second. With Nginx, your Raspberry Pi could handle *tens of thousands* of requests with no problems! Since all we are going to be doing is serving static content, Nginx is exactly what we need. 
 
 ####Installing and Configuring Nginx
 
-Running a web server is one of the most common uses for the Raspberry Pi. In this part of the tutorial i am going to show you how to setup Nginx for serving PHP files (which is probably the most popular server-side scripting language used on Linux).
+Running a web server is one of the most common uses for the Raspberry Pi. In this part of the tutorial I am going to show you how to setup Nginx for serving PHP files, which probably is the most popular server-side scripting language used on Linux.
 
 The first thing we're going to do is update our software sources and install Nginx.
 
-Type this command to update the package lists. It will ask for a password. It won't show it as you type for security reasons.
+With this command we are going to tell APT to update the lists of available packages, or software. APT requires super user privileges to run, so we will use the command "sudo" (Super User do) to run it. Any command after "sudo" is run with super user privileges. Sudo will ask for a password to make sure you indeed want this program to have super user access. For security reasons, the password will not be shown as you type.
 
 ```
 sudo apt-get update
 ```
-And type this to update all of the Pi's installed software to the newest versions.
+Type this command to upgrade all the software on the Pi to their newest versions according to the new list of software obtained above.
 
 ```
 sudo apt-get upgrade
@@ -78,7 +86,7 @@ Now that Nginx is installed, we need to start it with this.
 sudo service nginx start
 ```
 
-With the service running, go ahead and navigate to your Pi's IP in a web browser and you a "Welcome to Nginx" page. This is the default page for Nginx, so if we see this then we know it's working.
+With the service running, go ahead and navigate to your Raspberry Pi's IP adress in a web browser. If everything was done correctly you should see a "Welcome to Nginx" page. This is the default page for Nginx. So if we see this, then we know it's working.
 
 By default Nginx serves its static content out of the /usr/share/nginx/www directory. However, the convention among the Linux community is to serve these files out of /var/www since this is commonly how Apache (Another popular but more heavy web server) is configured. 
 
@@ -384,23 +392,23 @@ Now we create the modpack directory that we referenced in the solder.php config
 sudo mkdir modpack
 ```
 
-Then we give permissions to the resources folder
+Then we give permissions to the resources folder. (If 755 does not work use 777)
 
 ```
-sudo chmod -R 777 resources
+sudo chmod -R 755 resources
 ```
 
 Then we give the modpack folder permissions.
 
 ```
-sudo chmod 777 -R modpack
+sudo chmod 755 -R modpack
 ```
 
 Then we give the permission for Solder to store data.
 
 ```
 cd ..
-sudo chmod 777 -R storage
+sudo chmod 755 -R storage
 ```
 
 ####Migrating the database
