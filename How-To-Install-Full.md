@@ -360,7 +360,7 @@ sudo nano solder.php
 Change the repo_location to this. Do not leave out the slash at the end.
 
 ```
-/var/www/TechnicSoler/public/modpack/
+/var/www/TechnicSolder/public/modpack/
 ```
 
 Then change the mirror url to http://255.255.255.255/modpack/ where 255.255.255.255 is your networks raspberry pi's external ip. This is not the same as an internal ip. To get your raspberry pi's external ip type "curl ifconfig.me". If you need to, you can temporarily exit your nano session by pressing control+z. Then you type the command.
