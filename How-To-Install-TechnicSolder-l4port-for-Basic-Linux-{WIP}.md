@@ -1,4 +1,4 @@
-December 22nd 2014 - Initial run through and learning the process, I will run through it again multiple times and update this page.
+December 22nd 2014 - Initial run through and learning the process, I will run through it again multiple times and update this page tomorrow, it is time for bed and I haven't had time to use this process on my personal solder server and do some real testing to make sure this is the right procedure. I have only gotten it up and running on a virtual box successfully using this method, more updates, better wording and test to come in the next week or so. - Razors
 
 ###How To Install TechnicSolder l4port
 
