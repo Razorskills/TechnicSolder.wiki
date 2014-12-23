@@ -144,13 +144,7 @@ sudo service php5-fpm restart
 Now we install the php extensions that TechnicSolder requires
 
 ```
-sudo apt-get install php5 php5-cli php5-curl php5-gd php5-mcrypt php5-mysql
-```
-This might take a while. Then you will need Composer a PHP Dependency Manager.
-(Ps. I am going to test but I think the curl install can be added with the others ^)
-
-```
-sudo apt-get install curl
+sudo apt-get install php5 php5-cli php5-curl php5-gd php5-mcrypt php5-mysql curl
 ```
 
 After this is all done, we want to get the actual TechnicSolder. For that we will need git. It might already be installed.
