@@ -4,7 +4,9 @@ Welcome to the Technic Solder wiki!
 
 [How To Install(Quick)](How-To-Install)
 
-[How To Install Solder on a Raspberry Pi](How To Install Solder on a Raspberry Pi)
+[How To Install Solder on a Raspberry Pi](https://github.com/TechnicPack/TechnicSolder/wiki/How-To-Install-Solder-on-a-Raspberry-Pi)
+
+[How To Install TechnicSolder l4port for Linux](https://github.com/TechnicPack/TechnicSolder/wiki/How-To-Install-TechnicSolder-l4port-for-Linux-%7BWIP%7D)
 
 [Adding Mods to the Mod Library](Adding-Mods-to-the-Mod-Library)
 
