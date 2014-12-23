@@ -243,50 +243,63 @@ sudo nano database.php
 ```
 Go down to the connections array. In it there will be a mysql array
 
-```php
-/*
-|--------------------------------------------------------------------------
-| Database Connections
-|--------------------------------------------------------------------------
-|
-| All of the database connections used by your application. Many of your
-| applications will no doubt only use one connection; however, you have
-| the freedom to specify as many connections as you can handle.
-|
-| All database work in Laravel is done through the PHP's PDO facilities,
-| so make sure you have the PDO drivers for your particular database of
-| choice installed on your machine.
-|
-*/
+```
+	/*
+	|--------------------------------------------------------------------------
+	| Database Connections
+	|--------------------------------------------------------------------------
+	|
+	| Here are each of the database connections setup for your application.
+	| Of course, examples of configuring each database platform that is
+	| supported by Laravel is shown below to make development simple.
+	|
+	|
+	| All database work in Laravel is done through the PHP PDO facilities
+	| so make sure you have the driver for your particular database of
+	| choice installed on your machine before you begin development.
+	|
+	*/
 
-'connections' => array(
+	'connections' => array(
 
-        'sqlite' => array(
-                'driver'   => 'sqlite',
-                'database' => 'application',
-                'prefix'   => '',
-        ),
+		'sqlite' => array(
+			'driver'   => 'sqlite',
+			'database' => __DIR__.'/../database/production.sqlite',
+			'prefix'   => '',
+		),
 
-        'mysql' => array(  # <<<<<==================== The Mysql array
-                'driver'   => 'mysql',
-                'host'     => '127.0.0.1',
-                'database' => 'database',
-                'username' => 'username',
-                'password' => '',
-                'charset'  => 'utf8',
-                'prefix'   => '',
-        ),
+		'mysql' => array(
+			'driver'    => 'mysql',
+			'host'      => 'localhost',
+			'database'  => 'solder',
+			'username'  => 'solder',
+			'password'  => 'solder',
+			'charset'   => 'utf8',
+			'collation' => 'utf8_unicode_ci',
+			'prefix'    => '',
+		),
 
-        'pgsql' => array(
-                'driver'   => 'pgsql',
-                'host'     => '127.0.0.1',
-                'database' => 'database',
-                'username' => 'root',
-                'password' => '',
-                'charset'  => 'utf8',
-                'prefix'   => '',
-                'schema'   => 'public',
-        ),
+		'pgsql' => array(
+			'driver'   => 'pgsql',
+			'host'     => 'localhost',
+			'database' => 'forge',
+			'username' => 'forge',
+			'password' => '',
+			'charset'  => 'utf8',
+			'prefix'   => '',
+			'schema'   => 'public',
+		),
+
+		'sqlsrv' => array(
+			'driver'   => 'sqlsrv',
+			'host'     => 'localhost',
+			'database' => 'database',
+			'username' => 'root',
+			'password' => '',
+			'prefix'   => '',
+		),
+
+	),
 ```
 We need to change the
 1. Username to "technicUser"
