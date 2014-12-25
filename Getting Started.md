@@ -1,4 +1,4 @@
-Technic Solder is a server-side PHP application based on the Laravel Framework. It's main goal is to provide delta encoded files for the Technic Launcher to process. This can include any type of file. Another goal is to process file checksums to ensure the receiver is obtaining unaltered files.
+Technic Solder is a server-side PHP application based on the Laravel Framework. It's main goal is to provide delta encoded files for the Technic Launcher to process. This can include any type of file. Another goal is to process file check-sums to ensure the receiver is obtaining unaltered files.
 
 ##Installing
 
@@ -37,7 +37,7 @@ SSH: `git clone git@github.com:TechnicPack/TechnicSolder.git`
 
 _Note: If you prefer to test dev changes, add `-b dev` to the clone command._
 
-Next step is to copy the `app/config-sample` folder to `app/config` and make the nesscary changes to suit your needs.
+Next step is to copy the `app/config-sample` folder to `app/config` and make the necessary changes to suit your needs.
 
 Now install the PHP dependencies from the root of the solder folder.
 
@@ -50,3 +50,12 @@ Solder already comes pre-setup and configure to use SQLite. If you wish to use a
 
 `php artisan migrate:install`
 `php artisan migrate`
+
+### Platform Linking
+
+`app/config/solder.php` has 2 values that need to be filled in:
+
+* **repo_location:** This points to the location of your repo files either locally or remotely. If your Solder install is on the same box as your mod repository, you can fill in the absolute path to those files. This will greatly increase the speed in which md5's are calculated for your database. If your mod repository is hosted elsewhere, you can simply put the web accessible URL in for this value. Make sure to include a trailing slash in *both* cases.
+* **mirror_url:** The mirror url is the web accessible url to your mod repository. If you are using a URL for repo_location you can just fill in the same value here.
+
+Platform API Keys are now handled through the application itself. See "Configure Solder -> API Key Management"
