@@ -1,0 +1,19 @@
+**Make sure to backup your SQL database and Modpack resources (images) before attempting**
+
+When updating your Solder install, you will be doing a complete wipe of the application. Just completely delete the Solder folder and following the Installation steps laid out in the [Getting Started](https://github.com/TechnicPack/TechnicSolder/wiki/Getting-Started) page.
+
+### Laravel DB migration changes
+
+Laravel changes the way it handles DB migrations which will cause problems when trying to migrate the new DB migrations in v0.7. 
+
+The old table name was set as 'laravel_migrations'. The new table name that tracks your migrations is set in `app/config/database.php` under the key-value pair `migrations`. Because of this, when you try to migrate the new changes, it will attempt to start from the beginning. 
+
+Old structure is as follows: 3 columns (bundle, name, batch).
+New structure is as follows: 2 columns (migration, batch).
+
+The `bundle` column can be deleted and the `name` column renamed to `migration`.
+
+Once you have done that and renamed the table as well with `RENAME TABLE `laravel_migrations` TO `migrations`, you should be able to execute `php artisan migrate` without any more issues.
+
+
+
