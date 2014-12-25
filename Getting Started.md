@@ -14,6 +14,7 @@ Before using Composer make sure to check for updates.
 
 `sudo composer self-update`
 
+***
 ### Installing using Composer
 
 Composer allows for you to create the Solder application with a single command.
@@ -26,6 +27,7 @@ Composer will download the latest stable release tag from the GitHub repo, read 
 
 **This will take a considerable amount of time. Be Patient.**
 
+***
 ### Manual Installation
 
 You can still install solder manually by cloning the GitHub repository and running a composer command.
@@ -41,6 +43,7 @@ Now install the PHP dependencies from the root of the solder folder.
 
 `composer install`
 
+***
 ### Database Setup
 
 Solder already comes pre-setup and configure to use SQLite. If you wish to use a different database, please make the necessary changes to app/config/database.php and run the DB migrations. 
