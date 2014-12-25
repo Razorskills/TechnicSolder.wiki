@@ -4,7 +4,7 @@ Welcome to the Technic Solder wiki!
 
 [Getting Started](https://github.com/TechnicPack/TechnicSolder/wiki/Getting-Started)
 
-[Updating to Solder v0.7-Dev and later](https://github.com/TechnicPack/TechnicSolder/wiki/Updating-to-Solder-v0.7-Dev-or-later)
+[Updating to Solder v0.7 and later](https://github.com/TechnicPack/TechnicSolder/wiki/Updating-to-Solder-v0.7-or-later)
 
 [Adding Mods to the Mod Library](Adding-Mods-to-the-Mod-Library)
 
