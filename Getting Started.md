@@ -51,6 +51,7 @@ Solder already comes pre-setup and configure to use SQLite. If you wish to use a
 `php artisan migrate:install`
 `php artisan migrate`
 
+***
 ### Platform Linking
 
 `app/config/solder.php` has 2 values that need to be filled in:
@@ -59,3 +60,16 @@ Solder already comes pre-setup and configure to use SQLite. If you wish to use a
 * **mirror_url:** The mirror url is the web accessible url to your mod repository. If you are using a URL for repo_location you can just fill in the same value here.
 
 Platform API Keys are now handled through the application itself. See "Configure Solder -> API Key Management"
+
+***
+### Log in!
+
+Once you have Solder configured, just access it at the url you set it up on and log in.
+
+The default user information is:
+
+> Email: admin@admin.com
+
+> Password: admin
+
+Change this information as soon as you log in!
