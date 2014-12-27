@@ -1,3 +1,26 @@
+## Updating Solder
+
+**Make sure to backup your SQL database before any update!**
+
+Puts the Solder application into maintenance mode. (No one can access)
+`php artisan down`
+
+This will pull the latest changes from the GitHub repo depending on the branch you cloned or specified to composer
+`git pull`
+
+This will update existing or new dependencies
+`composer update`
+_This command will fail if Solder is not put into maintenance mode_
+
+Brings the Solder application out maintenance mode.
+`php artisan up`
+
+If the update contains a new database migration (DB change), you will not notice it. Please make sure to always check the changelogs for any updates before proceeding.
+
+Here is the command to migrate new DB changes
+`php artisan migrate`
+
+## Updating to Solder v0.7 or later
 **Make sure to backup your SQL database and Modpack resources (images) before attempting**
 
 When updating your Solder install, you will be doing a complete wipe of the application. Just completely delete the Solder folder and following the Installation steps laid out in the [Getting Started](https://github.com/TechnicPack/TechnicSolder/wiki/Getting-Started) page.
@@ -14,6 +37,3 @@ New structure is as follows: 2 columns (migration, batch).
 The `bundle` column can be deleted and the `name` column renamed to `migration`.
 
 Once you have done that and renamed the table as well with `RENAME TABLE `laravel_migrations` TO `migrations`; you should be able to execute `php artisan migrate` without any more issues.
-
-
-
