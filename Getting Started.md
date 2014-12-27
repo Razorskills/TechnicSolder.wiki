@@ -25,6 +25,8 @@ _Note: If a stable release is not found or you prefer to test dev changes, add `
 
 Composer will download the latest stable release tag from the GitHub repo, read the provided composer.json file, and install all necessary dependencies required by Solder.
 
+**If promoted to clear VCS history, please say No (N). This will prevent you from getting updates in the future.**
+
 **This will take a considerable amount of time. Be Patient.**
 
 ***
