@@ -3,21 +3,27 @@
 **Make sure to backup your SQL database before any update!**
 
 Puts the Solder application into maintenance mode. (No one can access)
+
 `php artisan down`
 
 This will pull the latest changes from the GitHub repo depending on the branch you cloned or specified to composer
+
 `git pull`
 
 This will update existing or new dependencies
+
 `composer update`
+
 _This command will fail if Solder is not put into maintenance mode_
 
 Brings the Solder application out maintenance mode.
+
 `php artisan up`
 
 If the update contains a new database migration (DB change), you will not notice it. Please make sure to always check the changelogs for any updates before proceeding.
 
 Here is the command to migrate new DB changes
+
 `php artisan migrate`
 
 ## Updating to Solder v0.7 or later
