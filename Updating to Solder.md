@@ -42,4 +42,6 @@ New structure is as follows: 2 columns (migration, batch).
 
 The `bundle` column can be deleted and the `name` column renamed to `migration`.
 
-Once you have done that and renamed the table as well with `RENAME TABLE `laravel_migrations` TO `migrations`. You should be able to execute `php artisan migrate` without any more issues.
+Once you have done that and renamed the table as well with `RENAME TABLE `laravel_migrations` TO `migrations`.
+
+You should be able to execute `php artisan migrate` without any more issues.
