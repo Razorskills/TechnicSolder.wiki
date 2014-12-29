@@ -27,24 +27,9 @@ Before using Composer make sure to check for updates.
 `sudo composer self-update`
 
 ***
-### Installing using Composer
-
-Composer allows for you to create the Solder application with a single command.
-
-`composer create-project solder/solder <directory> --prefer-source --no-interaction --keep-vcs`
-
-_Note: specifying <directory> will rename the folder composer installs solder to, otherwise the default is the project name, 'solder'.
-
-_Note: If you prefer to test dev changes, please see the Manual installation below._
-
-Composer will download the latest stable release tag from the GitHub repo, read the provided composer.json file, and install all necessary dependencies required by Solder.
-
-**This will take a considerable amount of time. Be Patient.**
-
-***
 ### Manual Installation
 
-You can still install solder manually by cloning the GitHub repository and running a composer command.
+You can install solder manually by cloning the GitHub repository and running a composer command.
 
 HTTP: `git clone https://github.com/TechnicPack/TechnicSolder.git`
 
@@ -52,11 +37,15 @@ SSH: `git clone git@github.com:TechnicPack/TechnicSolder.git`
 
 _Note: If you prefer to test dev changes, add `-b dev` to the clone command._
 
-Next step is to copy the `app/config-sample` folder to `app/config` and make the necessary changes to suit your needs.
+Now install the application from the root of the solder folder.
 
-Now install the PHP dependencies from the root of the solder folder.
+`composer install --no-interaction --keep-vcs`
 
-`composer install`
+This will copy `app/config-sample` to `app/config` and `app/database-sample/production.sqlite` to `app/database/production.sqlite`
+
+_Note: `app/storage` requires write access by the web server.
+
+**This will take a considerable amount of time. Be Patient.**
 
 ***
 ### Database Setup
