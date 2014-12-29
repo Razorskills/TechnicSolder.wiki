@@ -31,15 +31,15 @@ Before using Composer make sure to check for updates.
 
 Composer allows for you to create the Solder application with a single command.
 
-`composer create-project solder/solder`
+`composer create-project solder/solder <directory> --keep-vcs`
 
-_Note: If a stable release is not found or you prefer to test dev changes, add `-sdev`._
+_Note: specifying <directory> will rename the folder composer installs solder to, otherwise the default is the project name, 'solder'.
+
+_Note: If you prefer to test dev changes, please see the Manual installation below._
 
 _Note: If you encounter the message "enter your GitHub credentials to go over the API rate limit" invoke composer with 'composer create-project solder/solder --prefer-source --no-interaction' to force it to use git for downloads instead of the api, this will require git to be installed (typically 'sudo apt-get install git')._
 
 Composer will download the latest stable release tag from the GitHub repo, read the provided composer.json file, and install all necessary dependencies required by Solder.
-
-**If promoted to clear VCS history, please say No (N). This will prevent you from getting updates in the future.**
 
 **This will take a considerable amount of time. Be Patient.**
 
