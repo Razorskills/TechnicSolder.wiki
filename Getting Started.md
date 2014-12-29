@@ -49,6 +49,7 @@ Composer will download the latest stable release tag from the GitHub repo, read 
 You can still install solder manually by cloning the GitHub repository and running a composer command.
 
 HTTP: `git clone https://github.com/TechnicPack/TechnicSolder.git`
+
 SSH: `git clone git@github.com:TechnicPack/TechnicSolder.git`
 
 _Note: If you prefer to test dev changes, add `-b dev` to the clone command._
@@ -62,7 +63,9 @@ Now install the PHP dependencies from the root of the solder folder.
 ***
 ### Database Setup
 
-Solder already comes pre-setup and configure to use SQLite. If you wish to use a different database, please make the necessary changes to app/config/database.php and run the DB migrations. 
+Solder already comes pre-setup and configure to use SQLite. 
+
+If you wish to use a different database, please make the necessary changes to app/config/database.php and run the DB migrations. 
 
 `php artisan migrate:install`
 `php artisan migrate`
