@@ -162,7 +162,7 @@ cd /var/www
 With git installed, we can now clone TechnicSolder to our server with the git clone command.
 
 ```
-sudo git clone -b l4port https://github.com/TechnicPack/TechnicSolder.git
+sudo git clone https://github.com/TechnicPack/TechnicSolder.git
 ```
 
 ####Setting up the MySql database
