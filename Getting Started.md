@@ -39,7 +39,7 @@ _Note: If you prefer to test dev changes, add `-b dev` to the clone command._
 
 Now install the application from the root of the solder folder.
 
-`composer install --no-interaction --keep-vcs`
+`composer install --no-interaction`
 
 This will copy `app/config-sample` to `app/config` and `app/database-sample/production.sqlite` to `app/database/production.sqlite`
 
