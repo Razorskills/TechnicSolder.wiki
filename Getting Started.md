@@ -1,6 +1,8 @@
 Technic Solder is a server-side PHP application based on the Laravel Framework. It's main goal is to provide delta encoded files for the Technic Launcher to process. This can include any type of file. Another goal is to process file check-sums to ensure the receiver is obtaining unaltered files.
 
-## Before you begin...
+##Installing
+
+### Before you begin...
 
 You will need to setup your server with a proper software stack. Technic recommends a "LEMP" stack. This stands for Linux OS, (E)Nginx web server, MySQL database server, and dynamic content processor PHP. Here are some great guides from Digital Ocean.
 
@@ -12,7 +14,8 @@ Arch Linux: https://www.digitalocean.com/community/tutorials/how-to-install-lemp
 
 CentOS 7: https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-on-centos-7
 
-##Installing
+***
+### Composer
 
 New to Solder v0.7 is Composer. Composer is a tool for dependency management in PHP. It allows you to declare the dependent libraries your project needs and it will install them in your project for you.
 
@@ -27,7 +30,7 @@ Before using Composer make sure to check for updates.
 `sudo composer self-update`
 
 ***
-### Manual Installation
+### Installation
 
 You can install solder manually by cloning the GitHub repository and running a composer command.
 
