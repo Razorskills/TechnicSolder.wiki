@@ -10,6 +10,8 @@ This will pull the latest changes from the GitHub repo depending on the branch y
 
 `git pull`
 
+_Note: If this fails, you probably installed solder using composer. Please reinstall using the Getting Started guide._
+
 This will update existing or new dependencies
 
 `composer update`
@@ -25,6 +27,8 @@ If the update contains a new database migration (DB change), you will not notice
 Here is the command to migrate new DB changes
 
 `php artisan migrate`
+
+**If you installed Solder using composer create-project, please reinstall solder again using the most recent info on the Getting Started guide.**
 
 ## Updating from Solder pre-v0.7 to v0.7 or later
 **Make sure to backup your SQL database and Modpack resources (images) before attempting**
