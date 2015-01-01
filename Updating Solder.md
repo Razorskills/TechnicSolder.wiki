@@ -1,4 +1,4 @@
-## Updating Solder
+## Updating from Solder v0.7 to v0.7 and up
 
 **Make sure to backup your SQL database before any update!**
 
