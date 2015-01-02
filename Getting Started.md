@@ -14,7 +14,7 @@ Arch Linux: https://www.digitalocean.com/community/tutorials/how-to-install-lemp
 
 CentOS 7: https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-on-centos-7
 
-_Note: Windows is not supported _
+_Note: Windows is not supported_
 
 ***
 ### Composer
