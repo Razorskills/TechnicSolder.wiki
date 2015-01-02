@@ -334,7 +334,6 @@ fg
 to resume your nano session.
 
 Then press control+x to exit, 'y' to save, and enter to confirm.
---------------- To here
 
 ```
 sudo nano app.php
@@ -346,6 +345,8 @@ to a random 32 character string, if you do not change it, it will cause an error
 
 example key only! do not use this one! 
 'key' => '3k6j2l5l7k4l2k5k7j3n7m5k3l2k7h4c',
+
+Then press control+x to exit, 'y' to save, and enter to confirm.
 
 Type
 
