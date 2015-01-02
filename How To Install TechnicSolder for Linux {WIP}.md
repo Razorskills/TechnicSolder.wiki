@@ -1,15 +1,15 @@
-December 22nd 2014 - Initial run through and learning the process, I will run through it again multiple times and update this page tomorrow, it is time for bed and I haven't had time to use this process on my personal solder server and do some real testing to make sure this is the right procedure. I have only gotten it up and running on a virtual box successfully using this method, more updates, better wording and test to come in the next week or so. - Razors
+Solder Version 0.7.0.6 - January 2nd 2015 - Doing a full test + Adapting to correct installation procedures - Razors
 
-###How To Install TechnicSolder l4port
+###How To Install TechnicSolder
 
-**Notice:** This tutorial has been copied and edited from Tommsy64 Raspberry Pi tutorial specifically for the l4port branch. Almost all of the documentation here is his and I do not claim it as my own. I have just figured out how to get it working step by step. I am sure there may be a few parts that could have been done in a better way. I am also expecting there to be slight changes in the install process, so if there is any problems let me know. Feel free to contribute to making the install process and documentation easier to understand and better so that the devs do not have to be helping new users.
+**Notice:** This tutorial has been copied and edited from Tommsy64 Raspberry Pi tutorial specifically for the new 0.7 Release. Almost all of the documentation here is his and I do not claim it as my own. I have just figured out how to get it working step by step. I am sure there may be a few parts that could have been done in a better way. I am also expecting there to be slight changes in the install process, so if there is any problems let me know. Feel free to contribute to making the install process and documentation easier to understand and better so that the devs do not have to be helping new users.
 
 ***
-This is a tutorial on how to install the new TechnicSolder l4port for anyone who has not had any previous experience setting up web servers. The top part is the Tutorial install with explanations, at the bottom there will be a set of instructions as minimal as possible and meant for the experienced users to make a quick copy and paste install and generally already know what they are doing. Use at your own risk.
+This is a tutorial on how to install version 0.7 of TechnicSolder. For anyone who has not had any previous experience setting up web servers. This Tutorial is a detailed install with explanations, experienced users who already know what they are doing could use this to make a quick copy and paste install. Use at your own risk.
 
 It is recommended that you have previous experience with any command line. (Microsoft Dos, Terminal)
 
-Even though this tutorial is written for Linux, and should be similiar for the Raspberry Pi, although I am sure some addition steps will need to be done.
+Even though this tutorial is written for Linux, and should be similiar for the Raspberry Pi, although I am not sure if there is any addition steps needed to be done.
 
 ---------------
 ###Setting up SSH
@@ -191,10 +191,10 @@ Now we select the database.
 ```
 use solder;
 ```
-Now we create a user that will be used to access the solder database by TechnicSolder. Replace "CHANGE THIS TO YOUR OWN PASSWORD" with another password
+Now we create a user that will be used to access the solder database by TechnicSolder. Replace "password" with another password
 
 ```
-create user 'technicUser'@'localhost' IDENTIFIED BY 'CHANGE THIS TO YOUR OWN PASSWORD';
+create user 'technicUser'@'localhost' IDENTIFIED BY 'password';
 ```
 Then we give that user access to the solder database.
 
@@ -314,11 +314,14 @@ sudo nano solder.php
 ```
 Change the repo_location to this. Do not leave out the slash at the end.
 
-(I still need to verify the repo location steps - Razors)
---------------- From here
-
+```
 /var/www/TechnicSolder/public/modpack/
-Then change the mirror url to http://255.255.255.255/modpack/ where 255.255.255.255 is your networks raspberry pi's external ip. This is not the same as an internal ip. To get your raspberry pi's external ip type "curl ifconfig.me". If you need to, you can temporarily exit your nano session by pressing control+z. Then you type the command.
+```
+Then change the mirror url to 
+```
+http://255.255.255.255/modpack/
+```
+where "255.255.255.255" is your networks's external ip. This is not the same as an internal ip. To get your external ip type "curl ifconfig.me". If you need to, you can temporarily exit your nano session by pressing control+z. Then you type the command.
 
 ```
 curl ifconfig.me
