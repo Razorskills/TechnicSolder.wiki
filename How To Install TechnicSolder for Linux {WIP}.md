@@ -377,12 +377,15 @@ Then we give the permission for Solder to store data.
 cd ../app
 sudo chmod 777 -R storage
 ```
-
+We are now going to move back a folder and also install composer globally to ensure proper execution.
 ```
 cd ..
 curl -sS https://getcomposer.org/installer | php
-sudo chmod 775 composer.phar
-php composer.phar update
+mv composer.phar /usr/local/bin/composer
+```
+Before using Composer make sure to check for updates.
+```
+sudo composer self-update
 ```
 
 ####Migrating the database
