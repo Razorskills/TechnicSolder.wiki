@@ -371,6 +371,7 @@ Then we give the modpack folder permissions.
 sudo chmod 775 -R modpack
 ```
 Then we give the permission for Solder to store data.
+(This 777 is currently a temporary fix/instruction. There is a proper way to do this I just do not have the time to get the best way to do this next step in 775 mode. But I promise I will get it in here soon. Unless someone else Decides to add it for me)
 
 ```
 cd ../app
