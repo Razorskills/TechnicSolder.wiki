@@ -304,8 +304,9 @@ Go down to the connections array. In it there will be a mysql array
 	),
 ```
 We need to change the
-1. Username to "technicUser"
-2. Password to the password you created for the technicUser
+1. Change 'default' => 'sqlite', to 'default' => 'mysql',
+2. Username to "technicUser"
+3. Password to the password you created for the technicUser
 
 Press control+x, 'y' to confirm save, and then finally enter to accept file name location.
 
