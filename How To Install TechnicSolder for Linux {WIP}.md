@@ -1,4 +1,4 @@
-Solder Version 0.7.0.6 - January 2nd 2015 - Doing a full test + Adapting to correct installation procedures - Razors
+Solder Version 0.7.0.6 - January 2nd 2015 - Doing a full test + Adapting to correct installation procedures... Currently a little broken - Razors
 
 ###How To Install TechnicSolder
 
