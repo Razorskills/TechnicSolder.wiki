@@ -14,6 +14,8 @@ Arch Linux: https://www.digitalocean.com/community/tutorials/how-to-install-lemp
 
 CentOS 7: https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-on-centos-7
 
+_Note: Windows is not supported _
+
 ***
 ### Composer
 
@@ -44,9 +46,13 @@ Now install the application from the root of the solder folder.
 
 This will copy `app/config-sample` to `app/config` and `app/database-sample/production.sqlite` to `app/database/production.sqlite`
 
-_Note: `app/storage` requires write access by the web server.
+
 
 **This will take a considerable amount of time. Be Patient.**
+
+Once the application is installed, make sure that the web directory root for the application is pointed to the public/ folder. Within the public folder, there is an index.php file that is the document root.
+
+_Note: `app/storage` folder and contents requires write access by the web server._
 
 ***
 ### Database Setup
