@@ -21,8 +21,6 @@ New to Solder v0.7 is Composer. Composer is a tool for dependency management in 
 
 Linux/Unix/Mac OS X: https://getcomposer.org/doc/00-intro.md#installation-linux-unix-osx
 
-Windows: https://getcomposer.org/doc/00-intro.md#installation-windows
-
 Installing the program globally is recommended to ensure proper execution.
 
 Before using Composer make sure to check for updates.
