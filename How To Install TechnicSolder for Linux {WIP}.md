@@ -432,8 +432,8 @@ sudo apt-get install perl libnet-ssleay-perl openssl libauthen-pam-perl libpam-r
 ```
 
 ```
-wget http://prdownloads.sourceforge.net/webadmin/webmin_1.720_all.deb
-dpkg --install webmin_1.720_all.deb
+wget http://prdownloads.sourceforge.net/webadmin/webmin_1.730_all.deb
+dpkg --install webmin_1.730_all.deb
 ```
 
 (If there are problems use: apt-get -f install)
