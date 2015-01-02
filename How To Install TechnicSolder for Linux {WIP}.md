@@ -244,6 +244,8 @@ sudo nano database.php
 Go down to the connections array. In it there will be a mysql array
 
 ```
+	'default' => 'sqlite',
+
 	/*
 	|--------------------------------------------------------------------------
 	| Database Connections
