@@ -1,4 +1,4 @@
-## Updating from Solder v0.7 to v0.7 and up
+## Updating from v0.7
 
 **Make sure to backup your SQL database before any update!**
 
@@ -30,7 +30,7 @@ Here is the command to migrate new DB changes
 
 **If you installed Solder using composer create-project, please reinstall solder again using the most recent info on the Getting Started guide.**
 
-## Updating from Solder pre-v0.7 to v0.7 or later
+## Updating from pre-v0.7
 **Make sure to backup your SQL database and Modpack resources (images) before attempting**
 
 When updating your Solder install, you will be doing a complete wipe of the application. Just completely delete the entire solder installation and follow the Installation steps laid out in the [Getting Started](https://github.com/TechnicPack/TechnicSolder/wiki/Getting-Started) page. Once installed, follow the Laravel DB migration steps below.
