@@ -376,11 +376,10 @@ sudo chmod 775 -R modpack
 ```
 Then we give the permission for Solder to store data.
 
-(If you are using the tutorial right now the 'app/storage' needs full access so do 777 instead of 775 for now. I will figure out how to give solder full access of it without using 777)
+(If you are using the tutorial right now I am trying to figure out how to have the files be owned by solder so we can use 775 instead of 777 since it is not the best way to do it as 777)
 ```
 cd ..
-sudo chown -R  www-data:www-data app/storage
-sudo chmod -R 775 app/storage
+sudo chmod -R 777 app/storage
 ```
 We are now going to install composer globally to ensure proper execution.
 ```
@@ -394,7 +393,7 @@ sudo composer self-update
 
 ####Migrating the database
 
-Make sure you are inyour TechnicSolder directory
+Make sure you are in the TechnicSolder directory
 
 ```
 cd /var/www/TechnicSolder
