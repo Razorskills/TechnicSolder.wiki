@@ -362,6 +362,7 @@ Now we create the modpack directory that we referenced in the solder.php config
 
 ```
 sudo mkdir modpack
+sudo mkdir modpack/mods
 ```
 Then we give permissions to the resources folder. (If 775 does not work use 777)
 
