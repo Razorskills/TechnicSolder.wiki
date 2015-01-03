@@ -376,10 +376,11 @@ sudo chmod 775 -R modpack
 ```
 Then we give the permission for Solder to store data.
 
-(If you are using the tutorial right now I am trying to figure out how to have the files be owned by solder so we can use 775 instead of 777 since it is not the best way to do it as 777)
+(This is needs to be usable by solder, if there are problems with it later, try changing this to 'sudo chmod -R 777 app/storage' but it is not recommended at all)
 ```
 cd ..
-sudo chmod -R 777 app/storage
+sudo chown -R www-data:www-data app/storage
+sudo chmod -R 775 app/storage
 ```
 We are now going to install composer globally to ensure proper execution.
 ```
