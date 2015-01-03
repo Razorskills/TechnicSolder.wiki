@@ -401,7 +401,7 @@ cd /var/www/TechnicSolder
 Type these three commands to set up composer, migrate and instantiate your TechnicSolder database.
 
 ```
-sudo composer install
+sudo composer install --no-interaction
 php artisan migrate:install
 php artisan migrate
 ```
