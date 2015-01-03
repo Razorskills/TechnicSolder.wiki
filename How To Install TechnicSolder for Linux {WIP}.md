@@ -1,4 +1,4 @@
-Solder Version 0.7.0.6 - January 2nd 2015 - Doing a full test + Adapting to correct installation procedures... Currently a little broken - Razors
+Solder Version 0.7.0.6 - January 3rd 2015 - Basic Testing Finished, Now just cleaning up a few more things, but this tutorial should cover it pretty well. - Razors
 
 ###How To Install TechnicSolder
 
@@ -9,7 +9,7 @@ This is a tutorial on how to install version 0.7 of TechnicSolder. For anyone wh
 
 It is recommended that you have previous experience with any command line. (Microsoft Dos, Terminal)
 
-Even though this tutorial is written for Linux, and should be similiar for the Raspberry Pi, although I am not sure if there is any addition steps needed to be done.
+Even though this tutorial is written for Linux, and should be similar for the Raspberry Pi, although I am not sure if there is any addition steps needed to be done.
 
 ---------------
 ###Setting up SSH
@@ -375,8 +375,8 @@ Then we give the modpack folder permissions.
 sudo chmod 775 -R modpack
 ```
 Then we give the permission for Solder to store data.
-(This 777 is currently a temporary fix/instruction. There is a proper way to do this I just do not have the time to get the best way to do this next step in 775 mode. But I promise I will get it in here soon. Unless someone else Decides to add it for me)
 
+(If you are using the tutorial right now the 'app/storage' needs full access so do 777 instead of 775 for now. I will figure out how to give solder full access of it without using 777)
 ```
 cd ..
 sudo chown -R  www-data:www-data app/storage
