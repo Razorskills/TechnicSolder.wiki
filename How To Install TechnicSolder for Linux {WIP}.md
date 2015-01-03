@@ -377,12 +377,12 @@ Then we give the permission for Solder to store data.
 (This 777 is currently a temporary fix/instruction. There is a proper way to do this I just do not have the time to get the best way to do this next step in 775 mode. But I promise I will get it in here soon. Unless someone else Decides to add it for me)
 
 ```
-cd ../app
-sudo chmod 777 -R storage
-```
-We are now going to move back a folder and also install composer globally to ensure proper execution.
-```
 cd ..
+sudo chown -R  www-data:www-data app/storage
+sudo chmod -R 775 app/storage
+```
+We are now going to install composer globally to ensure proper execution.
+```
 curl -sS https://getcomposer.org/installer | php
 mv composer.phar /usr/local/bin/composer
 ```
@@ -393,7 +393,7 @@ sudo composer self-update
 
 ####Migrating the database
 
-Go to your TechnicSolder directory
+Make sure you are inyour TechnicSolder directory
 
 ```
 cd /var/www/TechnicSolder
