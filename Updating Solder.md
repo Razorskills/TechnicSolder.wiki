@@ -1,4 +1,4 @@
-## Updating from v0.7
+## Updating from v0.7 onward
 
 **Make sure to backup your SQL database before any update!**
 
