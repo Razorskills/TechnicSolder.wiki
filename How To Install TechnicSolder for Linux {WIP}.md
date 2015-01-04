@@ -406,13 +406,14 @@ sudo composer install --no-interaction
 php artisan migrate:install
 php artisan migrate
 ```
-If you get any errors, make sure your database.php configuration is correct.
-(Also I keep having permission issues and have to do this at this point:
+As of right now, I am having to do this a second time after the migration. Otherwise I believe new files that are made during migration are not covered since they did not exist before, so run this command one more time and you will be golden.
 ```
 cd /var/www/TechnicSolder/app/storage
 sudo chown www-data:www-data -R *
 ```
-But I will find out the right way to do it and edit this asap)
+(But I will try find out if that is what is happening or not)
+
+If you get any errors, make sure your database.php configuration is correct.
 
 ####Configuring users
 
