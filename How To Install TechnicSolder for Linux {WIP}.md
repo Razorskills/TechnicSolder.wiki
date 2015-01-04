@@ -407,6 +407,12 @@ php artisan migrate:install
 php artisan migrate
 ```
 If you get any errors, make sure your database.php configuration is correct.
+(Also I keep having permission issues and have to do this at this point:
+```
+cd /var/www/TechnicSolder/app/storage
+sudo chown www-data:www-data -R *
+```
+But I will find out the right way to do it and edit this asap)
 
 ####Configuring users
 
