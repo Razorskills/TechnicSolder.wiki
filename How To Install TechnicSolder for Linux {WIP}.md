@@ -364,7 +364,7 @@ Now we create the modpack directory that we referenced in the solder.php config
 sudo mkdir modpack
 sudo mkdir modpack/mods
 ```
-Then we give permissions to the resources folder. (If 775 does not work use 777)
+Then we give permissions to the resources folder.
 
 ```
 sudo chmod -R 775 resources
@@ -408,7 +408,7 @@ php artisan migrate
 ```
 If you get any errors, make sure your database.php configuration is correct.
 
-####Configing users
+####Configuring users
 
 Go to http://your_server_ip_adress.com/ You will be presented with a login page. Login with the email
 
@@ -429,7 +429,7 @@ Change the password and email to your own password and email.
 From here, you can also add any other account that you wish to add.
 
 ####Webmin Setup:
-If you want use webmin to help monitor your server information here are the steps, otherwise you may ignore this step.
+If you want to use webmin to help monitor your server information here are the steps, otherwise you may ignore this last section.
 
 ```
 sudo apt-get install perl libnet-ssleay-perl openssl libauthen-pam-perl libpam-runtime libio-pty-perl apt-show-versions python
