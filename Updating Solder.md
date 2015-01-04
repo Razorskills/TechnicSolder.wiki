@@ -22,7 +22,7 @@ Brings the Solder application out maintenance mode.
 
 `php artisan up`
 
-If the update contains a new database migration (DB change), you will not notice it. Please make sure to always check the changelogs for any updates before proceeding.
+_Note: If the update contains a new database migration (DB change), you will not notice it. Please make sure to always check the changelogs for any updates before proceeding._
 
 Here is the command to migrate new DB changes
 
