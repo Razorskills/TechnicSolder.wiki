@@ -6,7 +6,7 @@ Puts the Solder application into maintenance mode. (No one can access)
 
 `php artisan down`
 
-This will pull the latest changes from the GitHub repo depending on the branch you cloned or specified to composer
+This will pull the latest changes from the GitHub repo
 
 `git pull`
 
