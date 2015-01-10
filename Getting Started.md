@@ -64,6 +64,7 @@ Solder already comes pre-setup and configure to use SQLite.
 If you wish to use a different database, please make the necessary changes to app/config/database.php and run the DB migrations. 
 
 `php artisan migrate:install`
+
 `php artisan migrate`
 
 ***
