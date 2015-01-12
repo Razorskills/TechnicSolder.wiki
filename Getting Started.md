@@ -14,6 +14,8 @@ Debian 7: https://www.digitalocean.com/community/tutorials/how-to-install-linux-
 
 Arch Linux: https://www.digitalocean.com/community/tutorials/how-to-install-lemp-nginx-mysql-php-stack-on-arch-linux
 
+CentOS 6: https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-on-centos-6
+
 CentOS 7: https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-on-centos-7
 
 _Note: Windows is not supported_
