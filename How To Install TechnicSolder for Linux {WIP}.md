@@ -392,6 +392,13 @@ Before using Composer make sure to check for updates.
 sudo composer self-update
 ```
 
+If you get 'Mcrypt PHP extension required' messages, run these commands:
+
+```
+cd /etc/php5/cli/conf.d
+sudo ln -s ../../mods-available/mcrypt.ini 20-mcrypt.ini
+```
+
 ####Migrating the database
 
 Make sure you are in the TechnicSolder directory
