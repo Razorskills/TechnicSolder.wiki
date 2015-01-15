@@ -25,6 +25,8 @@ _Windows installation is much more difficult and not recommended, although it ca
 
 New to Solder v0.7 is Composer. Composer is a tool for dependency management in PHP. It allows you to declare the dependent libraries your project needs and it will install them in your project for you.
 
+_When using the following guides, do not create your own composer.json file, and do not do the "composer install" or "php composer.phar install" command. These are handled later in this Getting Started guide._
+
 Linux/Unix/Mac OS X: https://getcomposer.org/doc/00-intro.md#installation-linux-unix-osx
 Windows: https://getcomposer.org/doc/00-intro.md#installation-windows
 
@@ -32,30 +34,30 @@ Installing the program globally is recommended to ensure proper execution.
 
 Before using Composer make sure to check for updates.
 
-If you installed Composer locally:
-`sudo php composer.phar self-update`
+If you installed Composer locally: `sudo php composer.phar self-update`
 
-If you installed it globally:
-`sudo composer self-update`
+If you installed it globally: `sudo composer self-update`
 
 ***
 ### Installation
 
 You can install solder manually by cloning the GitHub repository and running a composer command.
 
-HTTP: `git clone https://github.com/TechnicPack/TechnicSolder.git`
+HTTP (recommended): `git clone https://github.com/TechnicPack/TechnicSolder.git`
 
 SSH: `git clone git@github.com:TechnicPack/TechnicSolder.git`
 
 _Note: If you prefer to test dev changes, add `-b dev` to the clone command._
 
+This will create a new directory called "Technic Solder" which we don't want. Move all the directory's contents to the root folder.
+
+`mv "Technic Solder/*" /.`
+
 Now install the application from the root of the solder folder.
 
-If you installed Composer locally:
-`php composer.phar install --no-interaction`
+If you installed Composer locally: `php composer.phar install --no-interaction`
 
-If you installed it globally:
-`composer install --no-interaction`
+If you installed it globally: `composer install --no-interaction`
 
 This will copy `app/config-sample` to `app/config` and `app/database-sample/production.sqlite` to `app/database/production.sqlite`
 
