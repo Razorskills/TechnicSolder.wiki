@@ -18,7 +18,7 @@ CentOS 6: https://www.digitalocean.com/community/tutorials/how-to-install-linux-
 
 CentOS 7: https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-on-centos-7
 
-_Note: Windows is not supported_
+_Windows installation is much more difficult and not recommended, although it can be made to work._
 
 ***
 ### Composer
@@ -26,6 +26,7 @@ _Note: Windows is not supported_
 New to Solder v0.7 is Composer. Composer is a tool for dependency management in PHP. It allows you to declare the dependent libraries your project needs and it will install them in your project for you.
 
 Linux/Unix/Mac OS X: https://getcomposer.org/doc/00-intro.md#installation-linux-unix-osx
+Windows: https://getcomposer.org/doc/00-intro.md#installation-windows
 
 Installing the program globally is recommended to ensure proper execution.
 
