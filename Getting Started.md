@@ -32,6 +32,10 @@ Installing the program globally is recommended to ensure proper execution.
 
 Before using Composer make sure to check for updates.
 
+If you installed Composer locally:
+`sudo php composer.phar self-update`
+
+If you installed it globally:
 `sudo composer self-update`
 
 ***
@@ -47,6 +51,10 @@ _Note: If you prefer to test dev changes, add `-b dev` to the clone command._
 
 Now install the application from the root of the solder folder.
 
+If you installed Composer locally:
+`php composer.phar install --no-interaction`
+
+If you installed it globally:
 `composer install --no-interaction`
 
 This will copy `app/config-sample` to `app/config` and `app/database-sample/production.sqlite` to `app/database/production.sqlite`
