@@ -1,4 +1,4 @@
-Technic Solder is a server-side PHP application based on the Laravel Framework. It's main goal is to provide delta encoded files for the Technic Launcher to process. This can include any type of file. Another goal is to process file check-sums to ensure the receiver is obtaining unaltered files.
+Technic Solder is a server-side PHP application based on the Laravel Framework. Its main goal is to provide delta encoded files for the Technic Launcher to process. This can include any type of file. Another goal is to process file check-sums to ensure the receiver is obtaining unaltered files.
 
 **This application is intended for experienced system administrators**
 
