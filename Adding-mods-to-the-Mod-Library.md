@@ -14,18 +14,14 @@
 ```
 Example 1:
 - modA-1.0.zip
-|
-+-- mods
-|  |
-+  \-- modA-1.0.jar
+  - mods/
+    - modA-1.0.jar
 
 Example 2:
 - configPack-1.0.zip
-|
-+-- config
-|   |
-|   +-- configA.cfg
-|   +-- configB.cfg
-+-- config.txt
-\-- server.dat
+  - config/
+    - configA.cfg
+    - configB.cfg
+- config.txt
+- server.dat
 ```
