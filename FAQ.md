@@ -7,3 +7,7 @@ Solder logs are separated by dates.
 **The platform doesn't recognize my Solder install when I point it to http://mysolderwebsite.com/api/**
 
 Point it to `http://mysolderwebsite.com/api` instead.
+
+**How do I set up Solder on a server without SSH access?**
+
+Set up the server files locally, and use FTP to copy them to your server.
