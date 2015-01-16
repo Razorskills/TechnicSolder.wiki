@@ -18,7 +18,7 @@ CentOS 6: https://www.digitalocean.com/community/tutorials/how-to-install-linux-
 
 CentOS 7: https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-on-centos-7
 
-_Windows installation is not recommended, although it can be made to work with great difficulty. Seriously, just use Linux._
+_Note: Windows installation is not supported (No help will be provided.)_
 
 ***
 ### Composer
