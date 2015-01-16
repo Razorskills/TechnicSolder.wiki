@@ -49,7 +49,7 @@ SSH: `git clone git@github.com:TechnicPack/TechnicSolder.git`
 
 _Note: If you prefer to test dev changes, add `-b dev` to the clone command._
 
-This will create a new directory called "Technic Solder" which we don't want. Move all the directory's contents to the root folder, and delete the empty directory.
+This will create a copy of Solder in a new directory called "Technic Solder" which we don't want. Move all the directory's contents to the root folder, and delete the empty directory.
 
 `mv "Technic Solder"/* /.`
 
