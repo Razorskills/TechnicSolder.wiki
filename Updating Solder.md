@@ -14,7 +14,8 @@ _Note: If this fails, you probably installed solder using composer. Please reins
 
 This will update existing or new dependencies
 
-`composer update`
+If you installed composer locally: `pcp composer.phar update`
+If you installed it globally: `composer update`
 
 _This command will fail if Solder is not put into maintenance mode_
 
