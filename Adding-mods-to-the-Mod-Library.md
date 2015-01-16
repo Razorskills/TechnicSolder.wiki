@@ -11,7 +11,6 @@
 11. Click verify on the versions this will create an MD5 and then from here the mod is added
 
 # Mod Package Structure examples
-```
 Example 1:
 - modA-1.0.zip
   - mods/
@@ -24,4 +23,3 @@ Example 2:
     - configB.cfg
 - config.txt
 - server.dat
-```
