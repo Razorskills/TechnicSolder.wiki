@@ -14,7 +14,7 @@ _Note: If this fails, you probably installed solder using composer. Please reins
 
 This will update existing or new dependencies
 
-If you installed composer locally: `pcp composer.phar update`
+If you installed composer locally: `php composer.phar update`
 
 If you installed it globally: `composer update`
 
