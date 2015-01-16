@@ -2,13 +2,13 @@ The zipped mods must at least include a "mods" folder, within which you place th
 
 Then you must zip the mods directory and name it according to the TechnicSolder naming convention ([modname]-[version].zip), and place it within your mods repository within a directory named [modname].
 
-If you want to include customised configuration files for your mod pack, you should create a "config" directory at the same level as the "mods" directory mentioned above, and place your customised files within it. You then include both directories in your zip file. The structure might look like this:
+If you want to include customized configuration files for your mod pack, you should create a "config" directory at the same level as the "mods" directory mentioned above, and place your customised files within it. You then include both directories in your zip file. The structure might look like this:
 
-- mods
+- mods/
   - modfile.jar
-- config
+- config/
   - modconfig.cfg
-  - modconfig_directory
+  - modconfig_directory/
     - otherconfig.cfg
     - onemoreconfig.cfg
 
