@@ -11,6 +11,9 @@
 11. Click verify on the versions this will create an MD5 and then from here the mod is added
 
 # Mod Package Structure examples
+
+[See here for more information on the mod package structure](Zip file structure)
+
 Example 1:
 - modA-1.0.zip
   - mods/
