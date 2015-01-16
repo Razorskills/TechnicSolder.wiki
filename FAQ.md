@@ -3,3 +3,7 @@
 `app/storage/logs/solderlog-<date>`
 
 Solder logs are separated by dates.
+
+## The platform doesn't recognize my Solder install when I point it to http://mywebsite.com/api/
+
+Point it to `http://mywebsite.com/api` instead.
