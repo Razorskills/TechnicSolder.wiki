@@ -1,5 +1,5 @@
-### Where are Solder log files
+### Where are Solder log files?
 
 `app/storage/logs/solderlog-<date>`
 
-Solder logs are separated by dates
+Solder logs are separated by dates.
