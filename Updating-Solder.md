@@ -8,6 +8,7 @@ Puts the Solder application into maintenance mode. (No one can access)
 
 This will pull the latest changes from the GitHub repo
 
+`git stash`
 `git pull`
 
 _Note: If this fails, you probably installed solder using composer. Please reinstall using the Getting Started guide._
