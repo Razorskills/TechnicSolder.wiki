@@ -47,13 +47,9 @@ HTTP (recommended): `git clone https://github.com/TechnicPack/TechnicSolder.git`
 
 SSH: `git clone git@github.com:TechnicPack/TechnicSolder.git`
 
+_Note: If you prefer the cloned directory to be named differently, append the name to the git command. (ex. https://github.com/TechnicPack/TechnicSolder.wiki.git solder)_
+
 _Note: If you prefer to test dev changes, add `-b dev` to the clone command._
-
-This will create a copy of Solder in a new directory called "Technic Solder" which we don't want. Move all the directory's contents to the root folder, and delete the empty directory.
-
-`mv "Technic Solder"/* /.`
-
-`rm --r "Technic Solder"`
 
 Now install the application from the root of the solder folder.
 
@@ -64,12 +60,11 @@ If you installed it globally: `composer install --no-interaction`
 This will copy `app/config-sample` to `app/config` and `app/database-sample/production.sqlite` to `app/database/production.sqlite`
 
 
-
 **This will take a considerable amount of time. Be Patient.**
 
-Once the application is installed, make sure that the web directory root for the application is pointed to the public/ folder. Within the public folder, there is an index.php file that is the document root.
+Once the application is installed, make sure that the web directory root for the application is pointed to the public folder. Within the public folder, there is an index.php file that is the document root.
 
-_Note: `app/storage` folder and contents requires write access by the web server._
+_Note: `public/resources` and `app/storage` folder and its contents requires write access by the web server._
 
 ***
 ### Database Setup
@@ -85,10 +80,11 @@ If you wish to use a different database, please make the necessary changes to ap
 ***
 ### Platform Linking
 
-`app/config/solder.php` has 2 values that need to be filled in:
+`app/config/solder.php` has 3 values that need to be filled in:
 
 * **repo_location:** This points to the location of your repo files either locally or remotely. If your Solder install is on the same box as your mod repository, you can fill in the absolute path to those files. This will greatly increase the speed in which md5's are calculated for your database. If your mod repository is hosted elsewhere, you can simply put the web accessible URL in for this value. Make sure to include a trailing slash in *both* cases.
 * **mirror_url:** The mirror url is the web accessible url to your mod repository. If you are using a URL for repo_location you can just fill in the same value here.
+* **md5filetimeout:** This is the amount of time Solder will wait before giving up trying to calculate the MD5 checksum.
 
 Platform API Keys are now handled through the application itself. See "Configure Solder -> API Key Management"
 
