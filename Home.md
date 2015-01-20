@@ -16,6 +16,4 @@ Welcome to the Technic Solder wiki!
 
 [How To Install Solder on a Raspberry Pi](How To Install Solder on a Raspberry Pi)
 
-[Using Amazon S3 with TechnicSolder](Using-Amazon-S3-with-TechnicSolder {WIP})
-
 [The Platform and iPv6](iPv6 info)
