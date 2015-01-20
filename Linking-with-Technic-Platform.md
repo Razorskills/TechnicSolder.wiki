@@ -1,15 +1,8 @@
 ####Linking your TechnicAcount with you Solder Website
-1. Goto the Technic Pack website (http://technicpack.net)
-2. Login to the website the go to the "Modpacks" Tab and click My Modpacks
-3. Then on the left sidebar you should see the "Link to API" button
-4. After clicking on the "Link to API" button you should see near the bottom a place to put information.
-5. In this input box enter the URL of your webserver (http://example.com) into the box and add to /api/ to the end of it. It should look like this: `http://example.com/api` If you set up your Solder server on a raspberry pi look at [this](Port-Forwarding) page to see how to set up the external domain/ip name.
-6. Click on the Link button.
-7. The Technic website will now verify the link key and register the URL to your username.
-
-
-
-####Configing Solder API Keys
-Go to the Configure solder>API Key Management tab and click add API key.
-
-Type your TechnicPlatform account username for the name. You can get the API key by logging into TechnicPlatform and going to ModPack>My Modpacks menubar. On the left select "Configure Solder API" and your API key will be shown. Copy that to the API Key textbox on your TechnicSolder and press Add Key.
+1. Goto the Technic Pack website (http://technicpack.net) and login.
+2. Click on your profile picture to bring up youe dropdown menu and click "Edit My Profile"
+3. Along the sub-menu on your profile will be an option for "Solder Configuration"
+4. Copy the API Key provide for you and login to your Solder instance.
+5. Go to the 'Configure Solder' > 'API Key Management' tab and click 'Add API Key'. Name the key whatever you like and paste the API Key provided from the Platform. Save and exit Solder.
+6. Go back to your Solder Configuration tab on your Platform profile, provide the full URL link to your Solder API in the Solder URL box. "http://solder.example.com/api/", and click Link Solder.
+7. The Technic website will now attempt verify the link key and register the URL to your username.
