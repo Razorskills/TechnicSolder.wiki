@@ -47,7 +47,7 @@ HTTP (recommended): `git clone https://github.com/TechnicPack/TechnicSolder.git`
 
 SSH: `git clone git@github.com:TechnicPack/TechnicSolder.git`
 
-_Note: If you prefer the cloned directory to be named differently, append the name to the git command. (ex. https://github.com/TechnicPack/TechnicSolder.wiki.git solder)_
+_Note: If you prefer the cloned directory to be named differently, append the name to the git command. (ex. `git clone git@github.com:TechnicPack/TechnicSolder.git solder`)_
 
 _Note: If you prefer to test dev changes, add `-b dev` to the clone command._
 
