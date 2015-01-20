@@ -6,7 +6,7 @@ Solder logs are separated by dates.
 
 **The platform doesn't recognize my Solder install when I point it to http://mysolderwebsite.com/api/**
 
-Point it to `http://mysolderwebsite.com/api` instead.
+This is an issue with your web server configuration. Please double check your configs.
 
 **How do I set up Solder on a server without SSH access?**
 
