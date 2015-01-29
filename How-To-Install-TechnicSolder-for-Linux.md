@@ -328,9 +328,9 @@ curl ifconfig.me
 ```
 Copy down the external ip somewhere and then type
 
-``
+```
 fg
-``
+```
 to resume your nano session.
 
 Then press control+x to exit, 'y' to save, and enter to confirm.
