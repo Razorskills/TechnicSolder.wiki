@@ -2,7 +2,7 @@ Solder Version 0.7.0.6 - January 3rd 2015 - Basic Testing Finished, Now just cle
 
 ###How To Install TechnicSolder
 
-***Notice:*** This tutorial has been copied and edited from Tommsy64 Raspberry Pi tutorial specifically for the new 0.7 Release. Almost all of the documentation here is his and I do not claim it as my own. I have just figured out how to get it working step by step. I am sure there may be a few parts that could have been done in a better way. I am also expecting there to be slight changes in the install process, so if there is any problems let me know. Feel free to contribute to making the install process and documentation easier to understand and better so that the devs do not have to be helping new users.
+**Notice:** This tutorial has been copied and edited from Tommsy64 Raspberry Pi tutorial specifically for the new 0.7 Release. Almost all of the documentation here is his and I do not claim it as my own. I have just figured out how to get it working step by step. I am sure there may be a few parts that could have been done in a better way. I am also expecting there to be slight changes in the install process, so if there is any problems let me know. Feel free to contribute to making the install process and documentation easier to understand and better so that the devs do not have to be helping new users.
 
 ***
 This is a tutorial on how to install version 0.7 of TechnicSolder. For anyone who has not had any previous experience setting up web servers. This Tutorial is a detailed install with explanations, experienced users who already know what they are doing could use this to make a quick copy and paste install. Use at your own risk.
@@ -11,12 +11,13 @@ It is recommended that you have previous experience with any command line. (Micr
 
 Even though this tutorial is written for Linux, and should be similar for the Raspberry Pi, although I am not sure if there is any addition steps needed to be done.
 
------------------
+---------------
 ###Setting up SSH
 
 Need linux SSH Tutorial Here
 
------------------
+----------------------------
+
 Now that you have a way to interact with the server, we need to install the programs needed for TechnicSolder.
 
 ###Setting up the Nginx web server
@@ -112,6 +113,7 @@ server {
         }
 }
 ```
+
 Press control+x to save and exit. When it asks if you want to modify storage buffer press 'y'. And press enter for the save name. If you get a permission denied message, it is because you left out to "sudo" in front of the command.
 
 Now we will create a symbolic link to the TechnicSolder config in the sites-enabled directory
@@ -144,6 +146,7 @@ Now we install the php extensions that TechnicSolder requires
 ```
 sudo apt-get install php5 php5-cli php5-curl php5-gd php5-mcrypt php5-mysql curl
 ```
+
 After this is all done, we want to get the actual TechnicSolder. For that we will need git. It might already be installed.
 
 ```
@@ -154,14 +157,15 @@ Now we will go to /var/www with the change directory command where all of Nginx'
 ```
 cd /var/www
 ```
-Downloading Technic Solder
+####Downloading Technic Solder
 
 With git installed, we can now clone TechnicSolder to our server with the git clone command.
 
 ```
 sudo git clone https://github.com/TechnicPack/TechnicSolder.git
 ```
-Setting up the MySql database
+
+####Setting up the MySql database
 
 Now that we have TechnicSolder installed, we need to create the database in which TechicSolder will store its information. For a database, we need to install mysql.
 
@@ -240,68 +244,68 @@ sudo nano database.php
 Go down to the connections array. In it there will be a mysql array
 
 ```
-    'default' => 'sqlite',
+	'default' => 'sqlite',
 
-    /*
-    |--------------------------------------------------------------------------
-    | Database Connections
-    |--------------------------------------------------------------------------
-    |
-    | Here are each of the database connections setup for your application.
-    | Of course, examples of configuring each database platform that is
-    | supported by Laravel is shown below to make development simple.
-    |
-    |
-    | All database work in Laravel is done through the PHP PDO facilities
-    | so make sure you have the driver for your particular database of
-    | choice installed on your machine before you begin development.
-    |
-    */
+	/*
+	|--------------------------------------------------------------------------
+	| Database Connections
+	|--------------------------------------------------------------------------
+	|
+	| Here are each of the database connections setup for your application.
+	| Of course, examples of configuring each database platform that is
+	| supported by Laravel is shown below to make development simple.
+	|
+	|
+	| All database work in Laravel is done through the PHP PDO facilities
+	| so make sure you have the driver for your particular database of
+	| choice installed on your machine before you begin development.
+	|
+	*/
 
-    'connections' => array(
+	'connections' => array(
 
-        'sqlite' => array(
-            'driver'   => 'sqlite',
-            'database' => __DIR__.'/../database/production.sqlite',
-            'prefix'   => '',
-        ),
+		'sqlite' => array(
+			'driver'   => 'sqlite',
+			'database' => __DIR__.'/../database/production.sqlite',
+			'prefix'   => '',
+		),
 
-        'mysql' => array(
-            'driver'    => 'mysql',
-            'host'      => 'localhost',
-            'database'  => 'solder',
-            'username'  => 'solder',
-            'password'  => 'solder',
-            'charset'   => 'utf8',
-            'collation' => 'utf8_unicode_ci',
-            'prefix'    => '',
-        ),
+		'mysql' => array(
+			'driver'    => 'mysql',
+			'host'      => 'localhost',
+			'database'  => 'solder',
+			'username'  => 'solder',
+			'password'  => 'solder',
+			'charset'   => 'utf8',
+			'collation' => 'utf8_unicode_ci',
+			'prefix'    => '',
+		),
 
-        'pgsql' => array(
-            'driver'   => 'pgsql',
-            'host'     => 'localhost',
-            'database' => 'forge',
-            'username' => 'forge',
-            'password' => '',
-            'charset'  => 'utf8',
-            'prefix'   => '',
-            'schema'   => 'public',
-        ),
+		'pgsql' => array(
+			'driver'   => 'pgsql',
+			'host'     => 'localhost',
+			'database' => 'forge',
+			'username' => 'forge',
+			'password' => '',
+			'charset'  => 'utf8',
+			'prefix'   => '',
+			'schema'   => 'public',
+		),
 
-        'sqlsrv' => array(
-            'driver'   => 'sqlsrv',
-            'host'     => 'localhost',
-            'database' => 'database',
-            'username' => 'root',
-            'password' => '',
-            'prefix'   => '',
-        ),
+		'sqlsrv' => array(
+			'driver'   => 'sqlsrv',
+			'host'     => 'localhost',
+			'database' => 'database',
+			'username' => 'root',
+			'password' => '',
+			'prefix'   => '',
+		),
 
-    ),
+	),
 ```
-We need to change the 
-1. Change 'default' => 'sqlite', to 'default' => 'mysql', 
-2. Username to "technicUser" 
+We need to change the
+1. Change 'default' => 'sqlite', to 'default' => 'mysql',
+2. Username to "technicUser"
 3. Password to the password you created for the technicUser
 
 Press control+x, 'y' to confirm save, and then finally enter to accept file name location.
@@ -316,8 +320,7 @@ Change the repo_location to this. Do not leave out the slash at the end.
 ```
 /var/www/TechnicSolder/public/modpack/
 ```
-Then change the mirror url to
-
+Then change the mirror url to 
 ```
 http://255.255.255.255/modpack/
 ```
@@ -338,9 +341,13 @@ Then press control+x to exit, 'y' to save, and enter to confirm.
 ```
 sudo nano app.php
 ```
-Change: 'key' => 'YourSecretKey!!!' to a random 32 character string, if you do not change it, it will cause an error later. just make something up. (Since this is used for the hash for encryption it is important for it to be random and not the same as other peoples. I took my solder api key and took 32 char of the 64 and pasted them there, its already random and unique, or you can make your own!)
+Change:
+'key' => 'YourSecretKey!!!'
+to a random 32 character string, if you do not change it, it will cause an error later. just make something up.
+(Since this is used for the hash for encryption it is important for it to be random and not the same as other peoples. I took my solder api key and took 32 char of the 64 and pasted them there, its already random and unique, or you can make your own!)
 
-example key only! do not use this one! 'key' => '3k6j2l5l7k4l2k5k7j3n7m5k3l2k7h4c',
+example key only! do not use this one! 
+'key' => '3k6j2l5l7k4l2k5k7j3n7m5k3l2k7h4c',
 
 Then press control+x to exit, 'y' to save, and enter to confirm.
 
@@ -370,29 +377,28 @@ sudo chmod 775 -R modpack
 Then we give the permission for Solder to store data.
 
 (This is needs to be usable by solder, if there are problems with it later, try changing this to 'sudo chmod -R 777 app/storage' but it is not recommended at all)
-
 ```
 cd ..
 sudo chown -R www-data:www-data app/storage
 sudo chmod -R 775 app/storage
 ```
 We are now going to install composer globally to ensure proper execution.
-
 ```
 curl -sS https://getcomposer.org/installer | php
 mv composer.phar /usr/local/bin/composer
 ```
 Before using Composer make sure to check for updates.
-
 ```
 sudo composer self-update
 ```
+
 If you get 'Mcrypt PHP extension required' messages, run these commands:
 
 ```
 cd /etc/php5/cli/conf.d
 sudo ln -s ../../mods-available/mcrypt.ini 20-mcrypt.ini
 ```
+
 ####Migrating the database
 
 Make sure you are in the TechnicSolder directory
@@ -408,7 +414,6 @@ php artisan migrate:install
 php artisan migrate
 ```
 As of right now, I am having to do this a second time after the migration. Otherwise I believe new files that are made during migration are not covered since they did not exist before, so run this command one more time and you will be golden.
-
 ```
 cd /var/www/TechnicSolder/app/storage
 sudo chown www-data:www-data -R *
@@ -428,6 +433,7 @@ and password
 ```
 admin
 ```
+
 Go to the configure solder>user management tab
 
 Click edit for the default admin account.
@@ -437,7 +443,6 @@ Change the password and email to your own password and email.
 From here, you can also add any other account that you wish to add.
 
 ####Webmin Setup:
-
 If you want to use webmin to help monitor your server information here are the steps, otherwise you may ignore this last section.
 
 ```
@@ -448,13 +453,15 @@ sudo apt-get install perl libnet-ssleay-perl openssl libauthen-pam-perl libpam-r
 wget http://prdownloads.sourceforge.net/webadmin/webmin_1.730_all.deb
 dpkg --install webmin_1.730_all.deb
 ```
+
 (If there are problems use: apt-get -f install)
 
 to connect to webmin, go to:
-
+``` 
 https://your_server_ip_adress:10000
+```
 
-----------------------
+--------------------------------------------
 If you need to be able to use webmin in ssl mode, do this:
 
 ```
@@ -464,7 +471,6 @@ sudo nano /etc/webmin/miniserv.conf
 Change ssl=1 to ssl=0
 
 then use:
-
 ```
 /etc/init.d/webmin restart
 ```
