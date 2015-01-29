@@ -135,9 +135,9 @@ After that the service should automatically be started and running. But we'll wa
 ```
 sudo service php5-fpm restart
 ```
-####Setting up TechnicSolder
+###Setting up TechnicSolder
 
-###Downloading dependencies
+####Downloading dependencies
 
 Now we install the php extensions that TechnicSolder requires
 
