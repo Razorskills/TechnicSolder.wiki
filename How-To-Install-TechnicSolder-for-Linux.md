@@ -1,16 +1,17 @@
 Solder Version 0.7.0.6 - January 3rd 2015 - Basic Testing Finished, Now just cleaning up a few more things, but this tutorial should cover it pretty well. - Razors
 
-How To Install TechnicSolder
+###How To Install TechnicSolder
 
-Notice: This tutorial has been copied and edited from Tommsy64 Raspberry Pi tutorial specifically for the new 0.7 Release. Almost all of the documentation here is his and I do not claim it as my own. I have just figured out how to get it working step by step. I am sure there may be a few parts that could have been done in a better way. I am also expecting there to be slight changes in the install process, so if there is any problems let me know. Feel free to contribute to making the install process and documentation easier to understand and better so that the devs do not have to be helping new users.
+***Notice:*** This tutorial has been copied and edited from Tommsy64 Raspberry Pi tutorial specifically for the new 0.7 Release. Almost all of the documentation here is his and I do not claim it as my own. I have just figured out how to get it working step by step. I am sure there may be a few parts that could have been done in a better way. I am also expecting there to be slight changes in the install process, so if there is any problems let me know. Feel free to contribute to making the install process and documentation easier to understand and better so that the devs do not have to be helping new users.
 
+***
 This is a tutorial on how to install version 0.7 of TechnicSolder. For anyone who has not had any previous experience setting up web servers. This Tutorial is a detailed install with explanations, experienced users who already know what they are doing could use this to make a quick copy and paste install. Use at your own risk.
 
 It is recommended that you have previous experience with any command line. (Microsoft Dos, Terminal)
 
 Even though this tutorial is written for Linux, and should be similar for the Raspberry Pi, although I am not sure if there is any addition steps needed to be done.
 
-Setting up SSH
+###Setting up SSH
 
 Need linux SSH Tutorial Here
 
